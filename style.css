@@ -1,0 +1,242 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+
+
+#text{
+  width:1600px;
+  height:92px;
+  background-color: #FFFFFF;
+  
+  
+}
+
+#text .docoment{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.docoment {
+  margin:16px 345px 16px 120px ;
+  padding:16px;
+}
+
+.docoment ul{
+  display: flex;
+  list-style:none ;
+  gap:32px;
+  font-size:16px;
+  font-weight:Medium;
+  color: #000000;
+  padding:34px;
+}
+
+
+.docoment  button{
+  background-color:#469165;
+  border-radius:4px;
+  font-size:16px;
+  color:#FFFFFF;
+  font-weight:semi bold;
+  
+
+
+}
+#banner{
+  text-align: center;
+  
+  background-color:#FFFFFF;
+  font-size:16px;
+  font-weight:Medium;
+  color: #469165;
+  padding:115px 120px 263px 120px ;
+  margin:0 auto ;
+  background-image: url("../assets/hero-bg.png");
+  background-repeat: no-repeat;
+}
+
+.banner-content h5{
+  background-color: #FFFFFF;
+  color: #469165;
+  font-size:16px;
+  font-weight:Medium;
+  border-radius:1000px;
+  align-items: center;
+  border:none ;
+}
+
+.banner-content h1 span{
+  color: #FFFFFF;
+  /* background-color:red; */
+}
+
+.banner-content p{
+  font-size:18px;
+  font-weight:regular;
+  color:#FFFFFF;
+  
+
+}
+.banner-content button .btn{
+  background-color:#469165 ;
+  height:52px ;
+  width:251px ;
+  color: #FFFFFF;
+  font-size:16px;
+  font-weight:semi bold ;
+  border-radius:4px;
+  gap:16px;
+  
+  
+}
+
+.banner-content button{
+  font-size:16px;
+  font-weight:semi bold ;
+  color:#FFFFFF;
+ 
+}
+
+.pic img{
+  background-color: red;
+  gap:30px ;
+  
+
+}
+#dbdt .about{
+    margin:0px 120px 80px 300px;  
+}
+
+#dbdt .about h2{
+  font-size:48px;
+  align-items: center;
+  color:#001931 ;
+  /* border:1px solid blue ; */
+}
+
+#dbdt .about p{
+  font-size:16px;
+  font-weight:Regular;
+  color:#627382;
+  align-items: center;
+  /* border:1px solid red ; */
+}
+.ghth{
+  /* border: 1px solid blueviolet; */
+  display: flex;
+}
+
+#card{
+  margin:44px 300px;
+  display: flex;
+  justify-content:space-around;
+}
+#card img{
+  height:60px;
+  width:60px;
+  margin:59px 96px 16px 96px ;
+  border-radius: ;
+}
+#card h2{
+  font-size:24px ;
+  font-weight: semi bold;
+  color: #001931;
+  margin-bottom:16px;
+
+}
+
+#card p{
+  font-size:16px;
+  font-weight:Regular;
+  color: #627382;
+}
+
+#step-two {
+  width:1360px;
+  height:600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#step-two .pmz h5{
+  font-size:16px;
+  font-weight:Medium;
+  color:#469165;
+}
+
+#step-two .pmz h1{
+  font-size:48;
+  font-weight:bold;
+  color:#001931;
+}
+#step-two .pmz p{
+  font-size:16px;
+  font-weight:Regular;
+  color: #627382;
+}
+#step-two .pmz ul{
+  font-size:16px;
+  font-weight:Medium;
+  color: #001931;
+  line-height:16px;
+}
+
+#jpm{
+  height:506px;
+  width:1600px;
+  
+}
+
+ #jpm .jys{
+  width:1360px;
+  height:384px;
+  background-color:#F7F6F2;
+  align-items: center;
+  padding:80px 40px 80px 600px ;
+ }
+
+ #jpm .jys h1{
+  font-size:48px ;
+  font-weight:Bold;
+  color: #001931;
+ }
+ #jpm .jys p{
+  font-size:16px;
+  font-weight:regular;
+  color: #627382;
+ }
+
+ #jpm .jys button{
+  width:194px;
+  height:52px;
+  background-color: #469165;
+  font-size:19px;
+  color:#FFFFFF;
+  margin: 0px 0px 16px 0px;
+ }
+ #jpm .jys .tut{
+  font-size:16px;
+  font-weight:Regular;
+  color: #627382; 
+ }
+
+#fot {
+  width:1600px;
+  height:348px;
+  background-color:#001931 ;
+}
+
+#fot img{
+  padding:120px 1341px 168px 120px ;
+}
+
+#fot p {
+    color: #ff5050;
+    text-align: center;
+}
+
+
